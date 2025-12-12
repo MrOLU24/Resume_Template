@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>OLUWASHOLA OLATUNJI - Resume</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+      }
+      body {
+        background-color: #f8fafc;
+        color: #1e293b;
+        line-height: 1.3;
+        padding: 15px;
+      }
+      .resume {
+        max-width: 8.5in;
+        margin: 0 auto;
+        background-color: #fff;
+        padding: 30px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        min-height: 11in;
+        position: relative;
+        border-radius: 8px;
+      }
+      .header {
+        margin-bottom: 15px;
+        border-bottom: 3px solid #059669;
+        padding-bottom: 15px;
+      }
+      .header h1 {
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #047857;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+      }
+      .header-line {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 10px;
+      }
+      .contact-info {
+        margin-bottom: 0;
+        font-size: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+      }
+      .contact-item i {
+        font-size: 11px;
+        color: #059669;
+      }
+      .section {
+        margin-bottom: 12px;
+      }
+      .section-title {
+        font-size: 14px;
+        text-transform: uppercase;
+        color: #047857;
+        font-weight: 700;
+        border-bottom: 2px solid #10b981;
+        padding-bottom: 2px;
+        margin-bottom: 8px;
+        letter-spacing: 1px;
+      }
+      .item {
+        margin-bottom: 10px;
+      }
+      .item-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+      .item-title {
+        font-weight: 600;
+        margin-bottom: 1px;
+        font-size: 13px;
+        color: #1e293b;
+      }
+      .item-subtitle {
+        font-style: italic;
+        color: #64748b;
+        margin-bottom: 1px;
+        font-size: 11px;
+      }
+      .item-date {
+        font-size: 9px;
+        color: #94a3b8;
+        margin-bottom: 3px;
+        white-space: nowrap;
+        text-align: right;
+      }
+      .item-link {
+        font-size: 9px;
+        color: #94a3b8;
+        margin-bottom: 3px;
+        white-space: nowrap;
+        text-align: right;
+      }
+      .item-description {
+        margin-bottom: 6px;
+        font-size: 11px;
+      }
+      .item-description p {
+        margin-bottom: 3px;
+      }
+      .item-description ul {
+        padding-left: 14px;
+        margin-bottom: 3px;
+      }
+      .item-description li {
+        margin-bottom: 1px;
+      }
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .skill {
+        background: linear-gradient(135deg, #10b981, #059669);
+        color: white;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 10px;
+        font-weight: 500;
+      }
+      .two-column {
+        display: flex;
+        gap: 20px;
+      }
+      .column {
+        flex: 1;
+      }
+      .pdf-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 18px;
+        background: linear-gradient(135deg, #059669, #047857);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        box-shadow: 0 4px 15px rgba(5, 150, 105, 0.3);
+        z-index: 1000;
+        transition: all 0.3s ease;
+        font-size: 13px;
+      }
+      .pdf-button:hover {
+        background: linear-gradient(135deg, #047857, #065f46);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(5, 150, 105, 0.4);
+      }
+      @media print {
+        body {
+          background-color: #fff;
+          padding: 0;
+          margin: 0;
+          font-size: 10px;
+        }
+        .resume {
+          box-shadow: none;
+          padding: 0.3in;
+          margin: 0;
+          max-width: 100%;
+          width: 100%;
+          min-height: auto;
+          border-radius: 0;
+        }
+        .header {
+          margin-bottom: 10px;
+          padding-bottom: 10px;
+        }
+        .header h1 {
+          font-size: 22px;
+        }
+        .section-title {
+          font-size: 12px;
+        }
+        .item-title {
+          font-size: 11px;
+        }
+        .item-subtitle {
+          font-size: 10px;
+        }
+        .item-description {
+          font-size: 10px;
+        }
+        .skill {
+          font-size: 9px;
+          padding: 1px 4px;
+          background: #e5e7eb !important;
+          color: #374151 !important;
+        }
+        .section {
+          margin-bottom: 8px;
+        }
+        .item {
+          margin-bottom: 6px;
+        }
+        .two-column {
+          gap: 15px;
+        }
+        a {
+          text-decoration: none;
+          color: #000;
+        }
+        .section {
+          page-break-inside: avoid;
+        }
+        .section-title {
+          border-bottom-color: #000;
+          color: #000;
+        }
+        .header h1 {
+          color: #000;
+        }
+        .header {
+          border-bottom-color: #000;
+        }
+        .pdf-button {
+          display: none;
+        }
+        @page {
+          size: letter;
+          margin: 0.4in;
+        }
+      }
+    </style>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <button onclick="generatePDF()" class="pdf-button">
+      <i class="fas fa-file-pdf"></i> Export PDF
+    </button>
+
+    <div class="resume">
+      <div class="header">
+        <h1>OLUWASHOLA OLATUNJI</h1>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>abdulafeezoluwashola2@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+2348026709004</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Lagos, Nigeria</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <a href="https://www.linkedin.com/in/mrolu-dev"
+              >linkedin.com/in/mrolu-dev</a
+            >
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <a href="https://github.com/MrOLU24">github.com/MrOLU24</a>
+          </div>
+          <!-- Portfolio removed as requested -->
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p>
+          DevOps Engineer with proven expertise in automating infrastructure,
+          CI/CD pipelines, cloud deployments, and system monitoring. Adept at
+          leveraging tools like Docker, Kubernetes, AWS, and Terraform to
+          deliver scalable, secure, and highly available solutions. Skilled in
+          scripting, configuration management, and collaborating with
+          development teams to optimize software delivery and reliability.
+          Passionate about driving operational excellence, reducing manual toil,
+          and enabling rapid, safe releases.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">DevOps Focus Areas</h2>
+        <div class="item-description">
+          <ul>
+            <li>Infrastructure as Code (IaC) with Terraform and Ansible</li>
+            <li>Containerization and orchestration (Docker, Kubernetes)</li>
+            <li>Cloud platforms: AWS, Azure, GCP</li>
+            <li>
+              CI/CD pipeline design and automation (GitHub Actions, Jenkins)
+            </li>
+            <li>
+              Monitoring, logging, and alerting (Prometheus, Grafana, ELK)
+            </li>
+            <li>Security best practices and compliance automation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Core Competencies</h2>
+        <div class="skills">
+          <div class="skill">DevOps Automation</div>
+          <div class="skill">CI/CD Pipeline Design</div>
+          <div class="skill">Cloud Infrastructure (AWS, Azure, GCP)</div>
+          <div class="skill">Docker & Kubernetes</div>
+          <div class="skill">Infrastructure as Code (Terraform, Ansible)</div>
+          <div class="skill">Monitoring & Logging</div>
+          <div class="skill">Configuration Management</div>
+          <div class="skill">Scripting (Bash, Python)</div>
+          <div class="skill">Security & Compliance</div>
+          <div class="skill">Incident Response</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">DevOps Engineer</div>
+              <div class="item-subtitle">Freelance & Contract Projects</div>
+            </div>
+            <div class="item-date">2022 - 2025</div>
+          </div>
+          <ul class="item-description">
+            <li>
+              Designed and implemented CI/CD pipelines using GitHub Actions and
+              Jenkins, reducing deployment times and increasing release
+              frequency.
+            </li>
+            <li>
+              Automated cloud infrastructure provisioning and management with
+              Terraform and Ansible across AWS and Azure environments.
+            </li>
+            <li>
+              Containerized applications with Docker and orchestrated
+              multi-service deployments using Kubernetes.
+            </li>
+            <li>
+              Set up monitoring and alerting solutions with Prometheus, Grafana,
+              and ELK stack to ensure system reliability and performance.
+            </li>
+            <li>
+              Collaborated with development teams to integrate automated
+              testing, security scanning, and compliance checks into pipelines.
+            </li>
+            <li>
+              Responded to incidents, performed root cause analysis, and
+              implemented preventive measures to improve uptime.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="two-column">
+        <div class="column">
+          <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="item">
+              <div class="item-header">
+                <div>
+                  <div class="item-title">HND Computer Science</div>
+                  <div class="item-subtitle">
+                    Gateway Polytechnic, Ogun State
+                  </div>
+                </div>
+                <div class="item-date">2019 - 2023</div>
+              </div>
+              <div class="item-description">
+                <p>Upper Credit</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2 class="section-title">Certifications</h2>
+            <div class="item">
+              <div class="item-title">
+                Diploma in Cloud & DevOps Engineering
+              </div>
+              <div class="item-subtitle">AltSchool Africa (2024)</div>
+            </div>
+            <div class="item">
+              <div class="item-title">AWS Certified Solutions Architect</div>
+              <div class="item-subtitle">Amazon Web Services (2023)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="column">
+          <div class="section">
+            <h2 class="section-title">DevOps & Cloud Skills</h2>
+            <div class="skills">
+              <div class="skill">AWS</div>
+              <div class="skill">Azure</div>
+              <div class="skill">GCP</div>
+              <div class="skill">Docker</div>
+              <div class="skill">Kubernetes</div>
+              <div class="skill">Terraform</div>
+              <div class="skill">Ansible</div>
+              <div class="skill">Linux Administration</div>
+              <div class="skill">Bash/Python Scripting</div>
+              <div class="skill">Prometheus/Grafana</div>
+              <div class="skill">ELK Stack</div>
+              <div class="skill">Git/GitHub</div>
+              <div class="skill">Jenkins</div>
+              <div class="skill">CI/CD Automation</div>
+              <div class="skill">Security & Compliance</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">DevOps Projects</h2>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">Cloud Infrastructure Automation</div>
+              <div class="item-subtitle">Terraform, AWS, Ansible</div>
+            </div>
+          </div>
+          <div class="item-description">
+            <p>
+              Automated provisioning and configuration of multi-tier cloud
+              environments, enabling rapid, repeatable deployments and cost
+              optimization.
+            </p>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">CI/CD Pipeline Implementation</div>
+              <div class="item-subtitle">GitHub Actions, Jenkins, Docker</div>
+            </div>
+          </div>
+          <div class="item-description">
+            <p>
+              Built and maintained automated pipelines for build, test, and
+              deployment, integrating security and compliance checks for
+              production readiness.
+            </p>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">Kubernetes Cluster Management</div>
+              <div class="item-subtitle">Kubernetes, Helm, Prometheus</div>
+            </div>
+          </div>
+          <div class="item-description">
+            <p>
+              Deployed and managed scalable containerized applications,
+              implemented monitoring and alerting, and optimized resource usage
+              for reliability.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <!-- Mobile App Projects section removed for DevOps focus -->
+      </div>
+
+      <div class="two-column">
+        <div class="column">
+          <div class="section">
+            <h2 class="section-title">References</h2>
+            <p>References available upon request</p>
+          </div>
+        </div>
+
+        <div class="column">
+          <div class="section">
+            <h2 class="section-title">Languages</h2>
+            <div class="item">
+              <div class="item-title">English</div>
+              <div class="item-description">
+                <p>Fluent</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+      function generatePDF() {
+        // Get the resume element
+        const element = document.querySelector(".resume");
+
+        // Configure html2pdf options
+        const opt = {
+          margin: [0.5, 0.5, 0.5, 0.5],
+          filename: "OLUWASHOLA_Resume.pdf",
+          image: { type: "jpeg", quality: 0.98 },
+          html2canvas: { scale: 2, useCORS: true },
+          jsPDF: { unit: "in", format: "letter", orientation: "portrait" },
+        };
+
+        // Create and save the PDF
+        html2pdf().set(opt).from(element).save();
+      }
+    </script>
+  </body>
+</html>

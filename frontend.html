@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>OLUWASHOLA OLATUNJI - Frontend Resume</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+      }
+      body {
+        background-color: #f8fafc;
+        color: #1e293b;
+        line-height: 1.35;
+        padding: 15px;
+      }
+      .resume {
+        max-width: 8.5in;
+        margin: 0 auto;
+        background-color: #fff;
+        padding: 30px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        min-height: 11in;
+        position: relative;
+        border-radius: 8px;
+      }
+      .header {
+        margin-bottom: 15px;
+        border-bottom: 3px solid #2563eb;
+        padding-bottom: 15px;
+      }
+      .header h1 {
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #1d4ed8;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+      }
+      .contact-info {
+        margin-bottom: 0;
+        font-size: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+      }
+      .contact-item i {
+        font-size: 11px;
+        color: #2563eb;
+      }
+      .section {
+        margin-bottom: 12px;
+      }
+      .section-title {
+        font-size: 14px;
+        text-transform: uppercase;
+        color: #1d4ed8;
+        font-weight: 700;
+        border-bottom: 2px solid #3b82f6;
+        padding-bottom: 2px;
+        margin-bottom: 8px;
+        letter-spacing: 1px;
+      }
+      .item {
+        margin-bottom: 10px;
+      }
+      .item-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+      .item-title {
+        font-weight: 600;
+        margin-bottom: 1px;
+        font-size: 13px;
+        color: #0f172a;
+      }
+      .item-subtitle {
+        font-style: italic;
+        color: #64748b;
+        margin-bottom: 1px;
+        font-size: 11px;
+      }
+      .item-date {
+        font-size: 9px;
+        color: #94a3b8;
+        margin-bottom: 3px;
+        white-space: nowrap;
+        text-align: right;
+      }
+      .item-link {
+        font-size: 9px;
+        color: #94a3b8;
+        margin-bottom: 3px;
+        white-space: nowrap;
+        text-align: right;
+      }
+      .item-description {
+        margin-bottom: 6px;
+        font-size: 11px;
+      }
+      .item-description p {
+        margin-bottom: 3px;
+      }
+      .item-description ul {
+        padding-left: 14px;
+        margin-bottom: 3px;
+      }
+      .item-description li {
+        margin-bottom: 1px;
+      }
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .skill {
+        background: linear-gradient(135deg, #3b82f6, #2563eb);
+        color: white;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 10px;
+        font-weight: 500;
+      }
+      .two-column {
+        display: flex;
+        gap: 20px;
+      }
+      .column {
+        flex: 1;
+      }
+      .pdf-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 18px;
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        box-shadow: 0 4px 15px rgba(37, 99, 235, 0.25);
+        z-index: 1000;
+        transition: all 0.3s ease;
+        font-size: 13px;
+      }
+      .pdf-button:hover {
+        background: linear-gradient(135deg, #1d4ed8, #1e3a8a);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+      }
+      @media print {
+        body {
+          background-color: #fff;
+          padding: 0;
+          margin: 0;
+          font-size: 10px;
+        }
+        .resume {
+          box-shadow: none;
+          padding: 0.3in;
+          margin: 0;
+          max-width: 100%;
+          width: 100%;
+          min-height: auto;
+          border-radius: 0;
+        }
+        .header {
+          margin-bottom: 10px;
+          padding-bottom: 10px;
+        }
+        .header h1 {
+          font-size: 22px;
+          color: #000;
+        }
+        .section-title {
+          font-size: 12px;
+          border-bottom-color: #000;
+          color: #000;
+        }
+        .item-title {
+          font-size: 11px;
+        }
+        .item-subtitle {
+          font-size: 10px;
+        }
+        .item-description {
+          font-size: 10px;
+        }
+        .skill {
+          font-size: 9px;
+          padding: 1px 4px;
+          background: #e5e7eb !important;
+          color: #374151 !important;
+        }
+        .section {
+          margin-bottom: 8px;
+          page-break-inside: avoid;
+        }
+        .item {
+          margin-bottom: 6px;
+        }
+        .two-column {
+          gap: 15px;
+        }
+        a {
+          text-decoration: none;
+          color: #000;
+        }
+        .header {
+          border-bottom-color: #000;
+        }
+        .pdf-button {
+          display: none;
+        }
+        @page {
+          size: letter;
+          margin: 0.4in;
+        }
+      }
+    </style>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <button onclick="generatePDF()" class="pdf-button">
+      <i class="fas fa-file-pdf"></i> Export PDF
+    </button>
+
+    <div class="resume">
+      <div class="header">
+        <h1>OLUWASHOLA OLATUNJI</h1>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>abdulafeezoluwashola2@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+2348026709004</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Lagos, Nigeria</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <a href="https://www.linkedin.com/in/mrolu-dev"
+              >linkedin.com/in/mrolu-dev</a
+            >
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <a href="https://github.com/MrOLU24">github.com/MrOLU24</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p>
+          Frontend & UX engineer shipping production React/Next experiences with
+          measurable business lift. Improved web vitals (LCP 3.2s to 1.6s),
+          raised booking conversion by 14%, and cut build-to-release cycles to
+          weekly. Lead 4-6 person squads, pairing with design/PM/backend to
+          deliver accessible, performant UI systems.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Core Competencies</h2>
+        <div class="skills">
+          <div class="skill">Frontend Engineering</div>
+          <div class="skill">Design Thinking</div>
+          <div class="skill">UI/UX Implementation</div>
+          <div class="skill">Responsive & Mobile-first</div>
+          <div class="skill">Component Architecture</div>
+          <div class="skill">Accessibility (a11y)</div>
+          <div class="skill">Performance Optimization</div>
+          <div class="skill">Design Systems</div>
+          <div class="skill">Product Discovery</div>
+          <div class="skill">UX Research</div>
+          <div class="skill">Team Leadership & Mentorship</div>
+          <div class="skill">Testing (Unit/E2E)</div>
+          <div class="skill">Collaboration & Communication</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">Technology Officer</div>
+              <div class="item-subtitle">
+                Crelivio Incorporations · Full-time
+              </div>
+            </div>
+            <div class="item-date">Sep 2024 - Aug 2025 · Remote, Lagos</div>
+          </div>
+          <ul class="item-description">
+            <li>
+              Delivered a 12-month roadmap; launched 3 brand/campaign sites and
+              2 service portals that grew inbound leads by 22% and lowered
+              bounce by 15% through UX and performance optimization.
+            </li>
+            <li>
+              Led a 6-person cross-functional pod; raised sprint predictability
+              to 90% and cut cycle time 18% via backlog refinement, PR SLAs, and
+              release checklists.
+            </li>
+            <li>
+              Built a lightweight design system and CI checks (a11y/lint/tests)
+              that reduced UI defects caught in QA by 25% and standardized
+              component reuse across properties.
+            </li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">Frontend Engineer</div>
+              <div class="item-subtitle">Geeky Experts | · Contract</div>
+            </div>
+            <div class="item-date">Sep 2025 - Dec · Remote, Nigeria</div>
+          </div>
+          <ul class="item-description">
+            <li>
+              Shipped a browser-based Integrity & Corrosion Analysis platform
+              (Next 15, React 19, TypeScript, Tailwind 4) covering 7 corrosion
+              models; cut model setup time 30% with metadata-driven forms.
+            </li>
+            <li>
+              Implemented typed validation guards and error categorization,
+              reducing submission errors 35% and speeding ops triage.
+            </li>
+            <li>
+              Added retries with exponential backoff and real-time API health
+              checks, raising API success to 99% and trimming TTF results 25%.
+            </li>
+            <li>
+              Integrated Azure microservices (auth, chatbot feedback, Resend
+              email reporting) and partnered with backend/DevOps to hold p95
+              latency under 500ms and improve stability.
+            </li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">Frontend Engineer</div>
+              <div class="item-subtitle">Klone · Full-time</div>
+            </div>
+            <div class="item-date">Feb 2025 - Present · Remote</div>
+          </div>
+          <ul class="item-description">
+            <li>
+              Redesigned booking flow end-to-end; improved conversion 12% and
+              cut payment drop-off 18% through clearer steps and error handling.
+            </li>
+            <li>
+              Delivered a mobile-first component library with shared patterns,
+              reducing duplicated UI work 30% and accelerating feature delivery.
+            </li>
+            <li>
+              Instrumented analytics and experiments (A/B), shipping weekly
+              iterations that lowered time-to-booking 20% and clarified funnel
+              visibility for PMs.
+            </li>
+            <li>
+              Drove modern frontend practices (lint/type/test gates, PR
+              templates, Storybook previews) to sustain quality while releasing
+              continuously.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">Professional Barbershop Website</div>
+              <div class="item-subtitle">
+                Next.js, TypeScript, Tailwind CSS, Framer Motion
+              </div>
+            </div>
+            <div class="item-link">kayverified.com</div>
+          </div>
+          <div class="item-description">
+            <p>
+              Built a responsive barbershop site with online booking, real-time
+              availability, testimonials, and mobile-first service catalog;
+              improved booking completion by 20% and delivered LCP at 1.8s on 4G
+              through image optimization and code splitting.
+            </p>
+          </div>
+        </div>
+
+        <!-- <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">Pajoma</div>
+              <div class="item-subtitle">React, TypeScript, Zustand</div>
+            </div>
+            <div class="item-link">pajoma.com</div>
+          </div>
+          <div class="item-description">
+            <p>mobile community platform for request</p>
+          </div>
+        </div> -->
+
+        <div class="item">
+          <div class="item-header">
+            <div>
+              <div class="item-title">DBDock</div>
+              <div class="item-subtitle">TypeScript, Next.js, Tailwind CSS</div>
+            </div>
+            <div class="item-link">dbdock.mintlify.app</div>
+          </div>
+          <div class="item-description">
+            <p>
+              Built a self-serve database documentation portal with auth, RBAC,
+              and searchable references; shipped schema explorer and quickstart
+              templates. Achieved 95/100 Lighthouse scores and cut onboarding
+              questions by 30% through clearer flows and examples.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-column">
+        <div class="column">
+          <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="item">
+              <div class="item-header">
+                <div>
+                  <div class="item-title">HND Computer Science</div>
+                  <div class="item-subtitle">
+                    Gateway Polytechnic, Ogun State
+                  </div>
+                </div>
+                <div class="item-date">2019 - 2023</div>
+              </div>
+              <div class="item-description">
+                <p>Upper Credit</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2 class="section-title">Certifications</h2>
+            <div class="item">
+              <div class="item-title">Diploma in Frontend Engineering</div>
+              <div class="item-subtitle">AltSchool Africa (2024)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="column">
+          <div class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills">
+              <div class="skill">JavaScript/TypeScript</div>
+              <div class="skill">React / Next.js</div>
+              <div class="skill">State Mgmt (Tanstack/Zustand/Redux)</div>
+              <div class="skill">HTML5</div>
+              <div class="skill">CSS3/SCSS</div>
+              <div class="skill">Tailwind / Bootstrap</div>
+              <div class="skill">Responsive Design</div>
+              <div class="skill">Accessibility</div>
+              <div class="skill">REST/GraphQL</div>
+              <div class="skill">Node.js</div>
+              <div class="skill">Express</div>
+              <div class="skill">Cypress / Playwright</div>
+              <div class="skill">Jest / React Testing Library</div>
+              <div class="skill">ESLint/Prettier</div>
+              <div class="skill">Git/GitHub</div>
+              <div class="skill">Figma</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+      function generatePDF() {
+        const element = document.querySelector(".resume");
+        const opt = {
+          margin: [0.5, 0.5, 0.5, 0.5],
+          filename: "frontend_Resume.pdf",
+          image: { type: "jpeg", quality: 0.98 },
+          html2canvas: { scale: 2, useCORS: true },
+          jsPDF: { unit: "in", format: "letter", orientation: "portrait" },
+        };
+        html2pdf().set(opt).from(element).save();
+      }
+    </script>
+  </body>
+</html>
